@@ -1,5 +1,8 @@
 # Nimbus Security
 
+> [!IMPORTANT]
+> **Archived on 2026-12-03.** This repository is no longer maintained. The vulnerability disclosure policy, scope and safe-harbor terms are in the gateway's [`docs/SECURITY.md`](https://github.com/nimbus-agent/Nimbus/blob/main/docs/SECURITY.md#reporting-a-vulnerability), and the invariant catalogue is [`docs/SECURITY-INVARIANTS.md`](https://github.com/nimbus-agent/Nimbus/blob/main/docs/SECURITY-INVARIANTS.md). Report a vulnerability through [private vulnerability reporting](https://github.com/nimbus-agent/Nimbus/security/advisories/new).
+
 The public security model and coordinated-disclosure process for [**Nimbus**](https://github.com/nimbus-agent/Nimbus) — the local-first AI agent for DevOps and platform teams.
 
 > **Canonical sources.** The authoritative, always-current security documentation lives in the main repo: [`docs/SECURITY-INVARIANTS.md`](https://github.com/nimbus-agent/Nimbus/blob/main/docs/SECURITY-INVARIANTS.md) and the Security Model section of [`docs/architecture.md`](https://github.com/nimbus-agent/Nimbus/blob/main/docs/architecture.md). This repo summarizes that posture for external readers and hosts the disclosure policy. This repository does not copy the catalogue or its counts: a copy kept here went stale, so the gateway's document is the only list.
